@@ -40,7 +40,7 @@ Daytime? Barely functioning. But when the night hits... that's when I'm truly al
 ### 📊 GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=BrianOrea00&theme=tokyonight&hide_border=false&show_icons=true" alt="GitHub Stats"/><br/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=BrianOrea00&theme=tokyonight&hide_border=false" alt="GitHub Streak"/><br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BrianOrea00&theme=tokyonight&hide_border=false" alt="GitHub Streak"/><br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrianOrea00&theme=tokyonight&hide_border=false&layout=compact" alt="Top Languages"/>
 </p>
 
