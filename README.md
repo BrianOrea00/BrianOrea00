@@ -13,8 +13,8 @@
 <br>
 
 ## 🌱 About Me
-I don't know why I'm here... but I'm happy to be here   
-Willing and eager to learn more every day.  
+I don't know why I'm here... but I'm happy to be here  
+Willing and eager to learn more every day. 
 Daytime? Barely functioning. But when the night hits... that's when I'm truly alive.
 
 ---
@@ -43,7 +43,7 @@ Daytime? Barely functioning. But when the night hits... that's when I'm truly al
 ### Operating Systems
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=windows,linux,debian" alt="Operating Systems" />
+  <img src="https://skillicons.dev/icons?i=windows,linux,debian,arch" alt="Operating Systems" />
   <br>
   <small>Windows 10/11 • WSL2 • Debian Linux</small>
 </div>
@@ -51,17 +51,12 @@ Daytime? Barely functioning. But when the night hits... that's when I'm truly al
 ---
 
 ## 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BrianOrea00&theme=tokyonight&show_icons=true&hide_border=false" alt="GitHub Stats"/>
-
+  <img src="https://readmestats.999857.xyz/api?username=BrianOrea00&theme=tokyonight&show_icons=true&hide_border=false" alt="GitHub Stats"/>
   <br>
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BrianOrea00&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
-
+  <img src="https://streak-stats.demolab.com/?user=BrianOrea00&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
   <br>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrianOrea00&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages"/>
+  <img src="https://readmestats.999857.xyz/api/top-langs/?username=BrianOrea00&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages"/>
 </p>
 
 
