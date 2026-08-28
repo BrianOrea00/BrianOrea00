@@ -14,7 +14,7 @@
 
 ## 🌱 About Me
 I don't know why I'm here... but I'm happy to be here  
-Willing and eager to learn more every day. 
+Willing and eager to learn more every day.  
 Daytime? Barely functioning. But when the night hits... that's when I'm truly alive.
 
 ---
@@ -22,48 +22,46 @@ Daytime? Barely functioning. But when the night hits... that's when I'm truly al
 ## 🛠️ Tech Stack
 
 ### Languages & Frameworks
-
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,html,css,js,ts,php,react,nodejs,express,angular,dotnet,arduino" alt="Languages & Frameworks" />
 </div>
 
 ### Databases
-
 <div align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL & MySQL" />
   <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
 </div>
 
 ### Tools & Technologies
-
 <div align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,neovim,npm,vite,bash" alt="Tools" />
 </div>
 
 ### Operating Systems
-
 <div align="center">
   <img src="https://skillicons.dev/icons?i=windows,linux,debian,arch" alt="Operating Systems" />
   <br>
-  <small>Windows 10/11 • WSL2 • Debian Linux</small>
+  <small>Windows 10/11 • WSL2 • Linux</small>
 </div>
 
 ---
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://readmestats.999857.xyz/api?username=BrianOrea00&theme=tokyonight&show_icons=true&hide_border=false" alt="GitHub Stats"/>
-  <br>
-  <img src="https://streak-stats.demolab.com/?user=BrianOrea00&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
-  <br>
-  <img src="https://readmestats.999857.xyz/api/top-langs/?username=BrianOrea00&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages"/>
-</p>
+   <img src="https://streak-stats.demolab.com/?user=BrianOrea00&theme=tokyonight&hide_border=false&v=1" alt="GitHub Streak"/>
+   <br>
+  <img src="https://readmestats.999857.xyz/api?username=BrianOrea00&theme=tokyonight&show_icons=true&hide_border=false&v=1" alt="GitHub Stats"/>
+   <br>
 
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BrianOrea00&theme=tokyonight" alt="Profile Details"/>
+  <br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BrianOrea00&theme=tokyonight" alt="Repos per Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BrianOrea00&theme=tokyonight" alt="Most Commit Language"/>
+</p>
 
 ---
 
 ## 📫 Contact Me
-
 - 📧 **Email:** <a href="mailto:deathscytheiv@gmail.com">deathscytheiv@gmail.com</a>
 - 📘 **Facebook:** <a href="https://www.facebook.com/orea.brian.5/">facebook.com/orea.brian.5</a>
 
