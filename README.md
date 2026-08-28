@@ -52,11 +52,11 @@ Daytime? Barely functioning. But when the night hits... that's when I'm truly al
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://readmestats.999857.xyz/api?username=BrianOrea00&theme=tokyonight&show_icons=true&hide_border=false&v=1" alt="GitHub Stats"/>
+  <img src="https://readmestats.999857.xyz/api?username=BrianOrea00&theme=tokyonight&show_icons=true&hide_border=false" alt="GitHub Stats"/>
   <br>
-  <img src="https://streak-stats.demolab.com/?user=BrianOrea00&theme=tokyonight&hide_border=false&v=1" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=BrianOrea00&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
   <br>
-  <img src="https://readmestats.999857.xyz/api/top-langs/?username=BrianOrea00&layout=compact&theme=tokyonight&hide_border=false&v=1" alt="Top Languages"/>
+  <img src="https://readmestats.999857.xyz/api/top-langs/?username=BrianOrea00&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages"/>
 </p>
 
 
